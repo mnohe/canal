@@ -1,0 +1,31 @@
+= canal
+
+:project-id: cnl
+:status: planning
+:owner: Max Noé
+
+Canal's default project: building Canal, the mechanisation of the Braid methodology (domain/state engine, CLI, and MCP server), and coordinating that work in this same repository as an intentional public showcase of Braid operating on its own implementation.
+
+== Purpose
+
+Turn Braid's already-formal mechanics (project/task identifiers, state transitions, eligibility rules, verification gates) into an executable tool, per the design brief in `braid-notes/canal-brief.adoc`.
+
+== Intended outcomes
+
+A domain model and state-transition engine independent of any interface; a CLI for humans, scripts, testing, and recovery; and an MCP server exposing Braid resources, prompts, and bounded tools to compatible agents. Canal enforces Braid's mechanical rules while leaving purpose, adequacy, architecture, and risk judgement to humans and reasoning agents.
+
+== Scope
+
+In scope: the three layers above and the storage/concurrency mechanics needed to make them safe across worktrees and machines. Out of scope, for now: anything not needed for the recommended first release (see the design brief's "Recommended first release" section).
+
+== Approach
+
+Follow the layering in the design brief: engine first, CLI second, MCP server third, each independently verifiable. `quickstarter/` in this repository predates the current Braid naming and mechanics (it still refers to uppercase filenames such as `WORKFLOW.adoc` and to the reopen-count circuit breaker, which current Braid does not have) and needs reconciliation against the committed Braid baseline before its content is treated as authoritative; that reconciliation is itself work for this project's backlog once the project starts.
+
+== Completion criteria
+
+* [ ] This is Canal's default project: it stays `ongoing` until the Supervisor closes it or the product is retired.
+
+== Roles
+
+Not yet assigned. At least one distinct actor is required in each of Implementer, Verifier, and Supervisor before this project can move to `ongoing`.

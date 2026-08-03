@@ -1,0 +1,36 @@
+= Project registry
+
+This is the central registry of the Braid workspace coordinated from this repository. `canal` is both the coordination authority and the product authority for its own Braid workspace: its project-management artefacts are colocated here deliberately, as an intentional showcase and dogfooding example of the methodology it mechanises.
+
+Check this file before minting a new project id.
+
+== Ongoing
+
+None yet.
+
+== Planning
+
+[cols="1,3,1"]
+|===
+| Id | Name | Start date
+
+| `cnl`
+| xref:cnl/project.adoc[canal]
+|
+|===
+
+== Paused
+
+None.
+
+== Completed
+
+None.
+
+== Cancelled
+
+None.
+
+== Reserved and archived ids
+
+None.
